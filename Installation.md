@@ -13,15 +13,16 @@ At the time of writing this article, PRO CFW supports 4 different PSP Kernel.
 
 If your PSP runs a firmware, lower or equal to 6.60, your PSP should be compatible to PRO CFW.
 
-Should your PSP run a firmware, lower than your target PRO Base Kernel Version, grab and install the appropriate Update File from the mirror chart below. (table needs serious updating)
+Should your PSP run a firmware, lower than your target PRO Base Kernel Version, grab and install the appropriate Update File from the mirror chart below. 
 
-```
-|| Version || UMD Models || GO Model ||
-|| 6.20 || [http://e6326a84.linkbucks.com DOWNLOAD] || [http://f6a9df67.linkbucks.com DOWNLOAD] ||
-|| 6.35 || [http://25e7f183.linkbucks.com DOWNLOAD] || [http://d1dcdcb2.linkbucks.com DOWNLOAD] ||
-|| 6.39 || [http://ce05fbdf.linkbucks.com DOWNLOAD] || [http://18a9b7cc.linkbucks.com DOWNLOAD] ||
-|| 6.60 || [http://38f9ef80.linkbucks.com DOWNLOAD] || [http://758de455.linkbucks.com DOWNLOAD] ||
-```
+(this table needs serious updating)
+
+| Version | UMD Models | GO Model |
+|:--------|:-----------|:---------|
+| 6.20 | [DOWNLOAD](http://e6326a84.linkbucks.com) | [DOWNLOAD](http://f6a9df67.linkbucks.com) |
+| 6.35 | [DOWNLOAD](http://25e7f183.linkbucks.com) | [DOWNLOAD](http://d1dcdcb2.linkbucks.com) |
+| 6.39 | [DOWNLOAD](http://ce05fbdf.linkbucks.com) | [DOWNLOAD](http://18a9b7cc.linkbucks.com) |
+| 6.60 | [DOWNLOAD](http://38f9ef80.linkbucks.com) | [DOWNLOAD](http://758de455.linkbucks.com) |
 
 ## Installation
 
