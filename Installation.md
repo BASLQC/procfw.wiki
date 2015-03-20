@@ -23,7 +23,7 @@ Should your PSP run a firmware, lower than your target PRO Base Kernel Version, 
 || 6.60 || [http://38f9ef80.linkbucks.com DOWNLOAD] || [http://758de455.linkbucks.com DOWNLOAD] ||
 ```
 
-= Installation =
+## Installation
 
 You read the introduction and now know your PSP is compatible to PRO CFW.
 Now it's time to install the [[Aftermarket Firmware Modules|AftermarketModules]] into your system.
@@ -36,14 +36,14 @@ You will find two (or three, if you got the 6.20 / 6.39 / 6.60 version) folders 
 * *[[620PRO_Permanent|Pro620Bootloader]]* - Permanent Bootloader Installer (for 6.20 Kernel only)
 * *CIPLFlasher* - Application to install a CIPL-based permanent Bootloader (for 1g and 2g-first gen units only)
 
-# Copy all of them onto your PSP inside the PSP/GAME subfolder and disconnect your PSP from PC.
-# Start the [[PROUPDATE Executable|PROUpdate]] to install the [[Aftermarket Modules]], delete it afterwards, you won't need it again unless you wish to uninstall PRO CFW again.
-# If you are running the 6.20 Kernel Version of PRO CFW, you can, if you wish to, execute the [[620PRO_Permanent|Pro620Bootloader]] executable, to install a custom bootloader to automatically load and execute [[Aftermarket Modules]] for you when you turn on your PSP, afterwards, delete this executable aswell, unless you wish to uninstall the bootloader again.
-# The same applies for 6.39 / 6.60 Kernel Version of PRO CFW, but using the CIPLFlasher application.
+1. Copy all of them onto your PSP inside the PSP/GAME subfolder and disconnect your PSP from PC.
+2. Start the [[PROUPDATE Executable|PROUpdate]] to install the [[Aftermarket Modules]], delete it afterwards, you won't need it again unless you wish to uninstall PRO CFW again.
+3. If you are running the 6.20 Kernel Version of PRO CFW, you can, if you wish to, execute the [[620PRO_Permanent|Pro620Bootloader]] executable, to install a custom bootloader to automatically load and execute [[Aftermarket Modules]] for you when you turn on your PSP, afterwards, delete this executable aswell, unless you wish to uninstall the bootloader again.
+4. The same applies for 6.39 / 6.60 Kernel Version of PRO CFW, but using the CIPLFlasher application.
 
 Note: Holding L Button during installation will reset your configuration to default and rewrite all the Aftermarket Modules.
 
-= Daily Use =
+## Daily Use
 
 You have installed the PRO CFW [[Aftermarket Modules]] on your PSP as described above.
 Now it's time to learn how to use it efficiently.
