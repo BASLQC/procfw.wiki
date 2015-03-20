@@ -1,4 +1,4 @@
-= Introduction =
+## Introduction
 
 The *620 PRO Bootloader Installer* is a application which is part of the PRO CFW Project.
 
